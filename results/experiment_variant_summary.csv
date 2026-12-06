@@ -1,0 +1,4 @@
+,mean purity,worst level
+K-means on spectra,0.6929166666666666,0.64
+K-means on derivatives,0.6925000000000001,0.5533333333333333
+DBSCAN on spectra (best EPS),0.5675,0.16666666666666666
